@@ -1,0 +1,17 @@
+Gender,Age,Height,Weight,BMI,Workout_Type,Experience_Level,Calories_Burned,Avg_BPM,Fat_Percentage,Muscle_Mass,Diet_Type,Protein_Intake,Carb_Intake,Fat_Intake,Water_Intake,Sleep_Hours,Stress_Level,Steps_Per_Day,Workout_Duration,Heart_Rate_Max,Heart_Rate_Rest,Flexibility,Endurance,Strength,Date
+Male,25,175,70,22.9,Cardio,Beginner,350,140,15,65,Balanced,120,250,80,2.5,8,3,8000,45,180,65,6,5,7,2024-01-15
+Female,30,165,60,22.0,Strength,Intermediate,400,130,18,55,High_Protein,150,200,90,2.0,7,4,7500,60,170,60,7,6,8,2024-01-15
+Male,28,180,75,23.1,Mixed,Advanced,500,150,12,70,Keto,100,50,120,3.0,6,2,10000,75,185,55,8,8,9,2024-01-15
+Female,35,160,55,21.5,Yoga,Beginner,200,110,20,50,Vegetarian,90,300,60,2.2,8,3,6000,30,160,65,9,4,5,2024-01-15
+Male,22,185,80,23.4,HIIT,Intermediate,450,160,14,68,Balanced,130,280,85,2.8,7,3,9000,40,190,60,6,7,8,2024-01-15
+Female,27,170,65,22.5,Cardio,Advanced,380,145,16,58,High_Protein,140,220,75,2.3,7,2,8500,50,175,62,7,8,7,2024-01-15
+Male,32,175,72,23.5,Strength,Beginner,420,135,17,66,Balanced,125,260,88,2.6,6,4,7000,55,178,63,5,6,7,2024-01-15
+Female,29,155,52,21.6,Pilates,Intermediate,250,115,19,48,Vegetarian,85,280,65,2.0,8,3,6500,35,165,68,8,5,6,2024-01-15
+Male,26,190,85,23.6,Mixed,Advanced,550,155,13,72,Keto,110,45,125,3.2,6,2,11000,80,192,58,7,9,9,2024-01-15
+Female,31,168,58,20.5,Yoga,Intermediate,220,105,21,52,High_Protein,95,290,70,2.4,7,3,7200,40,162,66,9,6,6,2024-01-15
+Male,24,182,78,23.5,HIIT,Beginner,480,165,15,69,Balanced,135,270,90,2.7,8,3,9500,45,185,62,6,6,7,2024-01-15
+Female,33,162,56,21.4,Cardio,Advanced,420,150,17,57,Vegetarian,100,310,68,2.1,6,2,8800,55,180,64,6,8,8,2024-01-15
+Male,29,178,74,23.4,Strength,Intermediate,460,140,16,67,High_Protein,145,230,95,2.9,7,3,8200,65,182,61,7,7,8,2024-01-15
+Female,25,167,63,22.6,Mixed,Beginner,320,125,18,54,Balanced,105,250,75,2.3,8,4,6800,50,170,67,6,5,6,2024-01-15
+Male,31,185,82,24.0,Pilates,Advanced,380,120,14,70,Keto,95,40,110,3.1,6,2,7800,40,175,59,8,8,8,2024-01-15
+
